@@ -3,6 +3,9 @@
 # Descriere aplicatie: 
 Aplicatia data permite logarea autentificatorilor, cautarea filmelor in catalog cu ajutorul filtrelor, adaugarea filmelor pentru administratori si dashboard-ul ce contine statistici relevante.
 
+# Link Figma: 
+https://www.figma.com/proto/329Z6uNDMs3IdPhFdFP4T2/Exercitiu-Profil?node-id=1-107&t=OkgdrT6EzoOw03pz-1
+
 # Login:
 <img width="942" height="589" alt="Capture4" src="https://github.com/user-attachments/assets/bea7e366-85a4-454c-9403-811cc381ec99" />
 
@@ -23,3 +26,4 @@ Aplicatia data permite logarea autentificatorilor, cautarea filmelor in catalog 
 
 # Diagrama sequence:
 <img width="677" height="414" alt="Capture3" src="https://github.com/user-attachments/assets/1ea43132-e45c-4aca-a27f-a6ca2ba00fb6" />
+
